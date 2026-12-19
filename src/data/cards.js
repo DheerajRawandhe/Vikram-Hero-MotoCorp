@@ -1,0 +1,48 @@
+// One entry per person. To add a person: copy a photo into public/cards/<n>.jpg
+// and add one more object below. `id` is used in the page link (/note/<id>).
+const c = (n, id, name, role, message) => ({ id, name, role, photo: `/cards/${n}.jpg`, message });
+
+export const cards = [
+  c(1, 'pawan-munjal', 'Dr Pawan Munjal Sir', '',
+    'Meeting you and Madam—even for just a brief two-minute interaction—truly felt like a lifetime moment for me. Thank you so much for your warmth, kindness, and inspiration. It is a memory I will always cherish.'),
+  c(2, 'sanjay-shejwal', 'Sanjay Shejwal Sir', '',
+    'The conversations during our get-togethers and the ABM discussions with you have been deeply inspiring. Your "Coffee Story" will always stay with me as a reminder of what true experience really means—creating genuine delight. Moving forward, I will always keep sharpening my axe and carrying these lessons with me. Thank you for the inspiration!'),
+  c(3, 'manish-mishra', 'Manish Mishra Sir', 'My first Zonal Head',
+    'To my very first Zonal Head—thank you so much, Sir, for showing me how true deep dives work and teaching me the importance of focusing on the right business levers. Beyond professional guidance, I am deeply grateful for the tremendous personal support you extended to me. I will truly miss your insightful stories. If I have ever made any mistake knowingly or unknowingly along the way, please forgive me. Wishing you continued success and good health ahead!'),
+  c(4, 'niranjan-uchil', 'Niranjan Uchil Sir', '',
+    'Your journey at Hero MotoCorp has always been a huge source of inspiration for me. The visits I got to do alongside you taught me so much and gave me insights that became invaluable learnings for my career. Thank you so much for always believing in me and supporting my growth. Wishing you continued success ahead!'),
+  c(5, 'nilesh-borade', 'Nilesh Borade Sir', 'My second Zonal Head',
+    'To my second Zonal Head—thank you so much, Sir, for all the technical learnings and for giving me the open freedom to explore and test my own ideas. I have always admired the clarity with which you explain complex topics and present your thoughts—that is something I will truly miss. Wishing you continued success and great milestones ahead!'),
+  c(6, 'vikram-singh', 'Vikram Singh Sir', 'My third Zonal Head',
+    'To my third Zonal Head—thank you so much, Sir, for all your constant support and the valuable learning opportunities you provided during my time working with you. Beyond the work, I will genuinely miss your great sense of humor and the positivity you brought to every interaction. Wishing you continued success and great milestones ahead!'),
+  c(7, 'prashant-sonar', 'Prashant Sonar Sir', 'My first RM · Raipur Area Office',
+    'To my very first RM at Hero MotoCorp—thank you so much, Sir, for guiding me right from the beginning at the Raipur Area Office and teaching me the A-to-Z fundamentals of HMCL. Everything I built my career on here started with the strong foundation you helped me lay. I will always be grateful for your mentorship and patience!'),
+  c(8, 'sreeram-sasi', 'Sreeram Sasi Sir', 'My second RM · Bhopal Area Office',
+    'To my 2nd and super cool RM at the Bhopal Area Office: thank you so much, Sir, for showing me how to stay calm under pressure and win situations without aggression. Watching you handle challenges with such composure and grace was one of the best leadership lessons of my journey at Hero MotoCorp. Wishing you continued success and happiness ahead!'),
+  c(9, 'rahul-savita', 'Rahul Savita Sir', 'My third RM · Indore Area Office',
+    'To my third—and final—RM at Hero MotoCorp in the Indore Area Office: thank you so much, Sir, for sparking my interest in digital automation and encouraging me to explore new, smarter ways of working. Learning under your guidance in Indore has been a fantastic closing chapter to my HMCL journey. Wishing you continued success and great milestones ahead!'),
+  c(10, 'adesh-basista', 'Adesh Basista Sir', '',
+    'Even though we never shared the same Area Office, I still got to learn so much from you. Thank you for always sharing such thoughtful advice whenever we interacted—I will genuinely miss our get-togethers and the great conversations alongside you. Wishing you continued success and good health ahead!'),
+  c(11, 'abhisekh-tayal', 'Abhisekh Tayal Sir', '',
+    'Dr. Saab Sir, thank you so much for always sharing your valuable tips on health and medicines whenever needed. I feel truly fortunate that I got the opportunity to work alongside you across both states—Chhattisgarh (Raipur) and Madhya Pradesh (Indore). I am definitely going to miss our cricket sessions, and even more so, hearing you call me "Vicky"! Wishing you good health, happiness, and continued success ahead!'),
+  c(12, 'pavan-pasupuleti', 'Pavan Pasupuleti Sir', '',
+    'Thank you so much for always being like a friend and standing by me with constant support—not just in my career, but throughout my MBA program as well. Having someone so encouraging in my corner made managing both work and studies so much easier. I will always be grateful for your friendship and guidance!'),
+  c(13, 'neeraj-tewari', 'Neeraj Tewari Sir', '',
+    'Every interaction with you has always left me with valuable insights. Thank you so much for constantly cheering the team on and for organizing such an unforgettable OBT in Kasauli. The memories we shared there will always remain special to me. Wishing you continued success and happiness ahead!'),
+  c(14, 'sujita-khemka', 'Sujita Khemka Madam', '',
+    'Thank you so much for your constant support and for all the insightful POSH learning sessions—the lessons you shared will truly stay with me even outside the organization. I am also thankful for all the wonderful Hero GoodLife trips we were part of. Your help, coordination, and support throughout those trips made every journey smooth and truly memorable. Wishing you continued success and many more great trips ahead!'),
+  c(15, 'natasha', 'Natasha Madam', '',
+    'Thank you so much for always providing me with valuable learning opportunities and your constant guidance throughout my journey. Wishing you continued success ahead!'),
+  c(16, 'yogesh-goleji', 'Yogesh Goleji', '',
+    'Thank you so much for all the learnings and endless fun along the way! Defending 8 runs in the final over to clinch that victory against Honda still gives me goosebumps even today. Beyond the work and cricket thrill, I am definitely going to miss your iconic dance moves! Wishing you continued success and great times ahead!'),
+  c(17, 'atul-bhagat', 'Atul Bhagat Ji', '',
+    'Thank you so much for all your support throughout your TM and MTS journey. Also thankful for your valuable tips and guidance during every international trip of ours—those insights made every journey so much smoother and more memorable. Wishing you continued success and many more great travels ahead!'),
+  c(18, 'naveen-ji', 'Naveen Ji', '',
+    'Thank you so much for all the learnings along the way. Above everything else, watching how effortlessly and humbly you carry yourself taught me the true value of simplicity. That is a lesson I will always carry with me. Wishing you continued success and happiness ahead!'),
+  c(19, 'shoeb-ji', 'Shoeb Ji', '',
+    'Thank you so much for always encouraging me and standing by me throughout my journey. Please forgive me for any unintended words or misunderstandings along the way—I carry only warmth, respect, and fond memories forward. Wishing you continued success and happiness ahead!'),
+  c(20, 'pratik', 'Pratik', '',
+    'Thank you so much, bro, for all the good times, laughs, and great memories we shared—especially our snooker sessions! Those breaks and games were easily some of the best parts of the journey. Wishing you massive success and many more winning shots ahead!'),
+];
+
+export const featuredCount = 9; // cards shown on the home page

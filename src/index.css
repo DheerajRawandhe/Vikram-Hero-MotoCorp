@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Light theme: clean white, deep violet, high contrast text ---- */
+:root {
+  --bg: 250 250 252;
+  --surface: 255 255 255;
+  --raised: 241 241 247;
+  --ink: 14 14 26;
+  --muted: 82 82 104;
+  --line: 223 223 233;
+  --brand: 98 64 240;
+  --brand-2: 196 60 220;
+  --on-brand: 255 255 255;
+  --accent: 245 158 11;
+  --glow-a: 124 92 255;
+  --glow-b: 255 120 190;
+  --glow-c: 255 190 90;
+  --glow-opacity: 0.28;
+  color-scheme: light;
+}
+
+/* ---- Dark theme: true black with violet and warm gold ---- */
+.dark {
+  --bg: 5 5 8;
+  --surface: 15 15 22;
+  --raised: 24 24 34;
+  --ink: 245 245 250;
+  --muted: 163 163 184;
+  --line: 40 40 56;
+  --brand: 150 124 255;
+  --brand-2: 232 112 255;
+  --on-brand: 255 255 255;
+  --accent: 255 190 90;
+  --glow-a: 110 80 255;
+  --glow-b: 214 70 200;
+  --glow-c: 255 160 60;
+  --glow-opacity: 0.32;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    @apply bg-bg text-ink antialiased;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply min-h-screen font-sans;
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--brand));
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: rgb(var(--accent) / 0.4);
+  }
+}
+
+@layer components {
+  /* Gradient used on the main buttons, logo and highlighted words */
+  .bg-brand-gradient {
+    background-image: linear-gradient(135deg, #6a46ff 0%, #a64dff 55%, #e15bff 100%);
+  }
+  .text-brand-gradient {
+    background-image: linear-gradient(100deg, rgb(var(--brand)) 0%, rgb(var(--brand-2)) 55%, rgb(var(--accent)) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .glass {
+    background: rgb(var(--surface) / 0.7);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+}
+
+/* Soft colour glows behind hero sections */
+.aurora {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  -webkit-mask-image: linear-gradient(#000 65%, transparent);
+  mask-image: linear-gradient(#000 65%, transparent);
+}
+.aurora::before,
+.aurora::after,
+.aurora > i {
+  content: '';
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: var(--glow-opacity);
+  animation: drift 18s ease-in-out infinite;
+}
+.aurora::before {
+  width: 42rem; height: 42rem; left: -12rem; top: -14rem;
+  background: rgb(var(--glow-a));
+}
+.aurora::after {
+  width: 36rem; height: 36rem; right: -10rem; top: 4rem;
+  background: rgb(var(--glow-b));
+  animation-delay: -6s;
+}
+.aurora > i {
+  width: 30rem; height: 30rem; left: 35%; bottom: -16rem;
+  background: rgb(var(--glow-c));
+  opacity: calc(var(--glow-opacity) * 0.7);
+  animation-delay: -12s;
+}
+
+/* Faint grid that fades out toward the edges */
+.grid-fade {
+  background-image:
+    linear-gradient(rgb(var(--line) / 0.55) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--line) / 0.55) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%);
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---- Gallery slideshow ---- */
+@keyframes fx-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fx-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.07); } }
+@keyframes slideprog { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.fx-in { animation: fx-in 0.9s ease both; }
+.fx-out { animation: fx-out 0.9s ease both; pointer-events: none; }
+.kb { animation: kenburns 9s ease-out both; }
