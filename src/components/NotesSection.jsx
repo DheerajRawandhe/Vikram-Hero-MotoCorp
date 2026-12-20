@@ -55,7 +55,7 @@ export default function NotesSection({ all = false }) {
             type="search"
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="Search your name, e.g. Nilesh"
+            placeholder="Search your name, e.g. Vikram"
             aria-label="Search by name"
             className="w-full rounded-full border border-line bg-surface py-3.5 pl-11 pr-11 text-base outline-none transition placeholder:text-muted focus:border-brand"
           />

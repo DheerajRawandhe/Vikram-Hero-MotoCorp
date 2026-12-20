@@ -34,7 +34,7 @@ export default function Footer() {
         <div>
           <div className="flex items-center gap-3"><HeroLogo className="h-8" /><span className="h-6 w-px bg-line" /><Logo /></div>
           <p className="mt-3 max-w-xs text-sm text-muted">
-            Five years of memories at {site.company}, and a heartfelt thank you to everyone who made them special.
+           Six years of memories at {site.company}, and a heartfelt thank you to everyone who made them special.
           </p>
         </div>
 

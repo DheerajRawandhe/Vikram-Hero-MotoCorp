@@ -43,7 +43,7 @@ export default function FinalCta() {
         <div aria-hidden="true" className="absolute -left-10 -top-16 h-56 w-56 rounded-full bg-white/15 blur-2xl" />
         <div aria-hidden="true" className="absolute -bottom-20 -right-10 h-64 w-64 rounded-full bg-amber-300/30 blur-3xl" />
         <h2 className="relative mx-auto max-w-2xl font-display text-3xl font-extrabold tracking-tight sm:text-5xl">
-          Five years. One heartfelt thank you.
+          Six years. One heartfelt thank you.
         </h2>
         <p className="relative mx-auto mt-4 max-w-lg text-lg text-white/85">
           Thank you for every lesson, every laugh and every journey together.

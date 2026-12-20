@@ -93,14 +93,30 @@ export default function Hero() {
             Farewell &middot; {site.company}
           </p>
 
-          <h1 className="mt-4 animate-rise font-display text-[2.4rem] font-extrabold leading-[1.05] tracking-tight [animation-delay:.08s] sm:text-5xl lg:text-[3.6rem]">
+          {/* <h1 className="mt-4 animate-rise font-display text-[2.4rem] font-extrabold leading-[1.05] tracking-tight [animation-delay:.08s] sm:text-5xl lg:text-[3.6rem]">
             Say goodbye the way they&apos;ll{' '}
             <span className="text-brand-gradient">remember.</span>
           </h1>
+           */}
+
+          {/* <h1 className="mt-4 animate-rise font-display text-[2.4rem] font-extrabold leading-[1.05] tracking-tight [animation-delay:.08s] sm:text-5xl lg:text-[3.6rem]">
+            A Ride I’ll Cherish Forever.{' '} 
+           
+            <span className="text-brand-gradient">Jan’21 - Dec’26</span>
+          </h1> */}
+
+
+<h1 className="mt-4 animate-rise font-display text-[2.4rem] font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-[3.6rem]">
+  A Ride I’ll Cherish Forever.
+  <span className="block text-brand-gradient">
+    Jan’21 - Dec’26
+  </span>
+</h1>
+
 
           <p className="mt-4 max-w-xl animate-rise text-lg leading-relaxed text-muted [animation-delay:.16s]">
-            Five years of learning, travel and friendship at {site.company}. Find your
-            card to open a personal thank-you note and a photo we share.
+           Thank You, Hero MotoCorp. Thank You, Everyone. 
+           Grateful for the Unforgettable Journey, Countless Memories.
           </p>
 
           <div className="mt-6 flex animate-rise flex-col gap-3 [animation-delay:.24s] sm:flex-row">
@@ -133,9 +149,13 @@ export default function Hero() {
               />
             </div>
             <div className="px-2 pb-1.5 pt-4">
-              <p className="font-serif leading-relaxed text-muted">
+              {/* <p className="font-serif leading-relaxed text-muted">
                 Thank you for every lesson, every journey and every memory. I will carry
                 all of them with me.
+              </p> */}
+
+              <p className="font-serif leading-relaxed text-muted">
+               From day one to today, Thank you for the guidance, support, milestones and memories that I will carry with me forever. Watch along as we rewind the best moments we shared together, Every Frame Tells a Story.
               </p>
               <p className="mt-2 font-script text-3xl text-brand">{site.sender}</p>
             </div>
