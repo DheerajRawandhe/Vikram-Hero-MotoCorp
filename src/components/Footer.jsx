@@ -56,9 +56,53 @@ export default function Footer() {
           <p className="mt-3 text-sm text-muted">{site.email}</p>
         </div>
       </div>
-      <p className="border-t border-line py-5 text-center text-sm text-muted">
+
+      {/* <p className="border-t border-line py-5 text-center text-sm text-muted">
         &copy; {new Date().getFullYear()} {site.sender} &middot; Made with <span className="text-brand">&#9829;</span>
-      </p>
+      </p> */}
+
+
+            {/* <p className="border-t border-line py-5 text-center text-sm text-muted">
+        &copy; {new Date().getFullYear()} {site.sender} &middot; Made with <span className="text-brand">&#9829;</span> by{' '}
+        <a
+          href={site.developer.url}
+          target="_blank"
+          rel="noreferrer"
+          className="font-semibold text-ink underline-offset-4 transition hover:text-brand hover:underline"
+        >
+          {site.developer.name}
+        </a>
+      </p> */}
+
+
+
+            <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-2 border-t border-line px-4 py-5 text-sm text-muted">
+        <span>
+          &copy; {new Date().getFullYear()} {site.sender} &middot; Made with <span className="text-brand">&#9829;</span> by
+        </span>
+        <a
+          href={site.developer.url}
+          target="_blank"
+          rel="noreferrer"
+          className="font-semibold text-ink underline-offset-4 transition hover:text-brand hover:underline"
+        >
+          {site.developer.name}
+        </a>
+        <a
+          href={site.developer.instagram}
+          target="_blank"
+          rel="noreferrer"
+          aria-label={`Contact ${site.developer.name} on Instagram`}
+          title="Contact on Instagram"
+          className="grid h-8 w-8 place-items-center rounded-full border border-line text-muted transition hover:-translate-y-0.5 hover:border-brand/60 hover:text-brand"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            {icons.instagram}
+          </svg>
+        </a>
+      </div>
+
+      
     </footer>
   );
 }

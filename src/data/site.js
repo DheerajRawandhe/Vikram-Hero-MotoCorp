@@ -5,6 +5,8 @@
 //   company: 'Hero MotoCorp',
 //   // heroPhoto: '/photos/vikarm-sir-img.jpeg', // photo in public/photos shown on the home page
 
+
+
 //   // heroPhoto: '/photos/vm.jpeg', // photo in public/photos shown on the home page
 //   heroPhoto: '/photos/vm-new.jfif', // photo in public/photos shown on the home page
   
@@ -43,7 +45,19 @@ export const site = {
   phone: '+91 8882066604',
   linkedin: 'https://www.linkedin.com', // TODO: put your real LinkedIn URL
   instagram: 'https://www.instagram.com/_vikram_malviya',
+
+    // Developer credit shown in the footer
+  // developer: { name: 'Code with DR', url: 'https://www.instagram.com/code_with_dr_' },
+
+    // Developer credit shown in the footer (name links to the profile, icon is the contact button)
+  developer: {
+    name: 'Code with DR',
+    url: 'https://www.instagram.com/code_with_dr_',
+    instagram: 'https://www.instagram.com/code_with_dr_',
+  },
 };
+
+
 
 // Gallery: photos 1..48 then the closing video.
 export const photoCount = 48;

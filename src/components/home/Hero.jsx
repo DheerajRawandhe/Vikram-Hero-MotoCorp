@@ -145,7 +145,9 @@ export default function Hero() {
                 alt={site.sender}
                 onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = demoPhoto(0); }}
                 // className="h-[clamp(260px,46vh,470px)] w-full object-cover object-[50%_18%]"
-                className="h-[clamp(300px,54vh,560px)] w-full object-cover object-[50%_18%]"
+                // className="h-[clamp(300px,54vh,560px)] w-full object-cover object-[50%_18%]"
+                // className="h-[clamp(300px,54vh,560px)] w-full object-cover oobject-[100%_22%] sm:object-[88%_20%] lg:object-[50%_18%]"
+                className="h-[clamp(300px,54vh,560px)] w-full object-cover object-[100%_22%] sm:object-[88%_20%] lg:object-[50%_18%]"
               />
             </div>
             <div className="px-2 pb-1.5 pt-4">
