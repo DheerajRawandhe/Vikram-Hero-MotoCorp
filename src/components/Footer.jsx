@@ -57,9 +57,9 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* <p className="border-t border-line py-5 text-center text-sm text-muted">
-        &copy; {new Date().getFullYear()} {site.sender} &middot; Made with <span className="text-brand">&#9829;</span>
-      </p> */}
+      <p className="border-t border-line py-5 text-center text-sm text-muted">
+        &copy; {new Date().getFullYear()} {site.sender} Malviya <span className="text-brand">&#9829;</span>
+      </p>
 
 
             {/* <p className="border-t border-line py-5 text-center text-sm text-muted">
@@ -74,7 +74,7 @@ export default function Footer() {
         </a>
       </p> */}
 
-
+{/* 
 
             <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-2 border-t border-line px-4 py-5 text-sm text-muted">
         <span>
@@ -100,7 +100,7 @@ export default function Footer() {
             {icons.instagram}
           </svg>
         </a>
-      </div>
+      </div> */}
 
       
     </footer>

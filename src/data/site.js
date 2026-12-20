@@ -50,11 +50,11 @@ export const site = {
   // developer: { name: 'Code with DR', url: 'https://www.instagram.com/code_with_dr_' },
 
     // Developer credit shown in the footer (name links to the profile, icon is the contact button)
-  developer: {
-    name: 'Code with DR',
-    url: 'https://www.instagram.com/code_with_dr_',
-    instagram: 'https://www.instagram.com/code_with_dr_',
-  },
+  // developer: {
+  //   name: 'Code with DR',
+  //   url: 'https://www.instagram.com/code_with_dr_',
+  //   instagram: 'https://www.instagram.com/code_with_dr_',
+  // },
 };
 
 
