@@ -158,7 +158,10 @@ export const cards = [
     'Thank you so much for always being there with hot tea, snacks, lunch, and daily help at the office! Truly appreciate all your hard work Deepak.'),
   c(50, 'indore-ao-sales-team', 'Indore AO Sales Team', 'Team',
     'To the amazing AO Sales Team—thank you for the incredible teamwork, energy, and memories along the way! Working with such a passionate crew has been a true privilege. Keep crushing targets and stay in touch!'),
-];
+  c(51, 'heroes', 'Heroes', 'The Whole Hero MotoCorp Family',
+    'I wanted to take a moment to send a quick note to all of my former colleagues: My buddies Rahul Sachdev, Vidula, Pawan, Sohan, Pandeyji, Piyush, Jazib, Soumya, Abhisekh, Anshulji, Nayakji, Sohamm, Rahul, Harshit, Rishanshu, Ashutosh, Anand, Vikesh, Pushpar, Irfaan, and many more loved ones. Thank you for the time we spent working together. Looking back at my journey at Hero MotoCorp, what stands out most is not just the projects or milestones—it is the people who made the daily grind collaborative, supportive, and genuinely memorable. Wishing you all continued success, good health, and great roads ahead.'),
+
+  ];
 
 export const featuredCount = 9; // cards shown on the home page
 
